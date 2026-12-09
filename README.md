@@ -1,22 +1,30 @@
-# Prashorst (Eric) Meas — Portfolio
+# Prashorst (Eric) Meas — Bio-Observatory Monograph Portfolio
 
-Personal portfolio website showcasing the bioinformatics research, computational simulations, and AI software engineering of **Prashorst (Eric) Meas** (Melbourne, Australia).
+**Author:** Prashorst (Eric) Meas
 
-## Run locally
+Interactive scientific monograph and research workbench showcasing health data science, longevity multi-omics bioinformatics, basal cognition & in silico survival epidemiology, physiological simulation, and local-first clinical software.
 
-Zero external dependencies required — run with Node.js (18+) or Python 3:
+Built with **TypeScript, React 19, Vite, Canvas 2D, and interactive SVG** — replacing static UI screenshots with six live interactive scientific specimens grounded directly in reproducible repositories and the Master of Health Data Analytics (Monash University, 2024–2026).
+
+## Live Site
+
+- https://prashorstmeas.github.io/
+
+## Run Locally
 
 ```bash
-npm start
+npm install
+npm run dev
 # Opens on http://127.0.0.1:4175
 ```
 
-Or with Python:
+## Typecheck & Build
 
 ```bash
-python3 -m http.server 4175
+npm run typecheck
+npm run build
 ```
 
-## Deploy to GitHub Pages
+## Deployment
 
-This is a static site (`index.html`, `styles.css`, `app.js`, `data.js`, and `assets/`). Push this directory to `prashorstmeas.github.io` (or enable GitHub Pages on any repository branch) with no build step required.
+Pushes to `main` build and deploy automatically to GitHub Pages via `.github/workflows/deploy.yml`.

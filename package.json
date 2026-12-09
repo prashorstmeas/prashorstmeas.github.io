@@ -1,13 +1,28 @@
 {
   "name": "prashorst-meas-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Personal portfolio website for Prashorst (Eric) Meas — Data Scientist & Bioinformatician",
+  "description": "Interactive scientific monograph & bio-observatory portfolio for Prashorst (Eric) Meas — Health Data Scientist & Bioinformatician",
   "scripts": {
-    "start": "node server.js"
+    "dev": "vite --host 127.0.0.1 --port 4175",
+    "start": "vite --host 127.0.0.1 --port 4175",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4175"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   }
 }
